@@ -30,6 +30,27 @@ A flexible Laravel package for adding save/bookmark functionality to any Eloquen
 -   [API Reference](#api-reference)
 -   [Testing](#testing)
 
+## Why This Package?
+
+### Popular Alternatives
+
+-   [maize-tech/laravel-markable](https://github.com/maize-tech/laravel-markable)
+-   [cybercog/laravel-love](https://github.com/cybercog/laravel-love) (bookmark feature)
+
+### What Makes This Package Unique
+
+✅ **Collections/Folders System** - Nested collections for organizing saved items (reading lists, watch later, favorites)
+
+✅ **Order Management** - Custom ordering within collections with `order_column`
+
+✅ **Metadata on Saves** - Notes, priorities, custom data on each save
+
+✅ **Unsorted Items Management** - Dedicated methods for items saved without a collection
+
+✅ **Mixed Models in Collections** - Save different model types in the same collection
+
+✅ **Move Between Collections** - `moveSavedItem()` for reorganizing saved items
+
 ## Installation
 
 Install the package via composer:
